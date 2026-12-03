@@ -1,0 +1,2 @@
+# mintcmd
+mintcmd.fun
